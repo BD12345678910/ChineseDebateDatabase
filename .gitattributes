@@ -1,0 +1,3 @@
+* text=auto eol=lf
+docs/data/matches/*.js -text -diff
+docs/data/index.js -diff

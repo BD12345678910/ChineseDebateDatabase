@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f7f2">
+<title>辩录 · 中文辩论资料库</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script defer src="data/index.js"></script>
+<script defer src="app.js"></script>
+<script defer src="read.js"></script>
+</head>
+<body>
+<header><div class="wrap top">
+<a href="#home" id="brand"><img src="mark.svg" width="37" height="37" alt="">辩录</a>
+<nav aria-label="主导航">
+<a href="#home" data-tab="home">辩题库</a>
+<a href="#pairs" data-tab="pairs">换边对读</a>
+<a href="#saved" data-tab="saved"><i data-icon="save"></i>收藏<span id="savedN"></span></a>
+</nav>
+<button id="about" type="button"><i data-icon="info"></i>关于资料库</button>
+</div></header>
+<main id="browse">
+<div id="hero">
+<div class="wrap hero">
+<div class="intro">
+<h1 id="heading">中文辩论资料库</h1>
+<div class="stats" id="stats"></div>
+<form id="search" role="search">
+<i data-icon="search"></i>
+<input type="search" id="q" maxlength="120" aria-label="搜索辩题、队伍" placeholder="搜索辩题、关键词或队伍名称" autocomplete="off">
+<button id="clear" type="button" aria-label="清空搜索" hidden><i data-icon="close"></i></button>
+<button type="submit" class="go">搜索</button>
+</form>
+<div class="quick" id="quick"></div>
+</div>
+<img src="art.svg" class="art" alt="">
+</div>
+</div>
+<div class="wrap layout">
+<aside>
+<h2><i data-icon="layers"></i>主题分类</h2>
+<div id="tags"></div>
+</aside>
+<div id="list">
+<div class="bar">
+<h2 id="count" aria-live="polite"></h2>
+<div class="controls">
+<label><select id="stage" aria-label="筛选比赛环节"><option value="">全部环节</option><option>立论</option><option>驳论</option><option>质询</option><option>小结</option><option>自由辩论</option><option>结辩</option><option>评委点评</option></select><i data-icon="down"></i></label>
+<label><select id="sort" aria-label="排序"><option value="many">场次最多</option><option value="short">辩题最短</option><option value="long">辩题最长</option></select><i data-icon="down"></i></label>
+</div>
+</div>
+<div id="results"></div><div id="pages"></div>
+</div>
+</div>
+</main>
+<main id="detail" class="wrap" hidden></main>
+<footer class="wrap"><span>辩录　/　中文辩论资料库</span><a href="https://huggingface.co/datasets/DBWBD/Chinese_Debate_Documents" target="_blank" rel="noopener">Hugging Face 数据集 ↗</a></footer>
+<dialog id="info"><form method="dialog"><button aria-label="关闭"><i data-icon="close"></i></button></form>
+<h2>关于辩录</h2>
+<p>辩录收录华语辩论赛的转写资料。可按辩题或队名搜索，用空格组合关键词，例如「原生家庭 复旦」。按 <kbd>/</kbd> 聚焦搜索框。</p>
+<p id="quality"></p>
+<p>相同辩题、对阵双方交换的两场比赛可进入「换边对读」。配对由程序推断，校队相同，出场辩手可能不同。主题、队伍、环节和时间戳来自自动整理，可能有误。引用前请核对原视频。</p>
+<p>检索和收藏在本机完成。清除浏览器数据会删除收藏。文本来自 DBWBD 的中文辩论数据集和既有的辩论资料库整理结果。</p>
+<a class="link" download="辩录-辩题索引.csv" href="data/motions.csv">下载辩题索引 CSV ↓</a>　<a class="link" href="https://huggingface.co/datasets/DBWBD/Chinese_Debate_Documents" target="_blank" rel="noopener">查看原始数据集 ↗</a>
+</dialog>
+<div id="toast" role="status"></div>
+<noscript>请开启 JavaScript 使用辩录。</noscript>
+</body></html>

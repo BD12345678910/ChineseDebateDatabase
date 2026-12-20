@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "blocks": 48241,
+    "turns": 342109,
+    "stripped_team_prefix": 2,
+    "pairs": 29,
+    "short_pair_candidates": 1,
+    "source": 1922,
+    "matches": 1921,
+    "motions": 808,
+    "excluded": 1
+  },
+  "review": [
+    [
+      1818,
+      "invalid_title"
+    ]
+  ]
+}
