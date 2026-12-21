@@ -1,4 +1,4 @@
-"""Build a static motion index from the IA's existing public-reader export.
+"""Build a static motion index from the segmented debate archive.
 No services, model inference or private app tables. Run from any directory.
 """
 import argparse
